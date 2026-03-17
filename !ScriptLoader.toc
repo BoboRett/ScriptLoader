@@ -1,0 +1,12 @@
+## Interface: 110207, 120000, 120001
+## Title: ScriptLoader
+## Author: BoboRett
+## Notes: Runs lua snippets on event
+## SavedVariables: ScriptLoaderDB
+## OptionalDeps: Ace3
+
+embeds.xml
+
+Constants.lua
+ScriptLoader.lua
+Config.lua
